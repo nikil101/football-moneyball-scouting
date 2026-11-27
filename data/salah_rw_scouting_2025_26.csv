@@ -1,0 +1,11 @@
+player,club,league,season,market_value_eur_m,apps,minutes,goals,assists,goals_per90,assists_per90,ga_per90,status,eliminated_round,notes
+Mohamed Salah,Liverpool,Premier League,2024-25,55.0,36,2900,29,18,0.90,0.56,1.46,Benchmark,0,Historic 2024-25 peak (29G 18A)
+Mohamed Salah,Liverpool,Premier League,2025-26,35.0,27,2146,7,7,0.29,0.29,0.59,Benchmark,0,2025-26 baseline (~0.55 xG/90 and ~2.1 chances created/90)
+Maghnes Akliouche,Monaco / PSG,Ligue 1,2025-26,50.0,31,2409,6,6,0.22,0.22,0.45,Eliminated,1,Fails <20M EUR budget ceiling (50M EUR MV)
+Yankuba Minteh,Brighton,Premier League,2025-26,45.0,36,2444,3,4,0.11,0.15,0.26,Eliminated,1,Fails <20M EUR ceiling (45M EUR MV / 70-80M GBP ask)
+Anis Hadj Moussa,Feyenoord,Eredivisie,2025-26,29.5,30,2555,11,6,0.39,0.21,0.60,Eliminated,2,Breakout 17 G+A pushed MV to 28-31M EUR
+Ben Doak,Bournemouth,Premier League,2025-26,22.0,8,,0,1,,,,Eliminated,2,20-25M GBP fee + small 8-app PL sample (0G 1A)
+Johan Bakayoko,RB Leipzig,Bundesliga,2025-26,20.0,20,,2,,,,,Eliminated,3,Borderline 20M EUR MV + 2 goals in rotation
+Roony Bardghji,FC Barcelona,La Liga,2025-26,15.0,21,,1,1,,,,Eliminated,3,15M EUR MV but limited output (1G 1A in 21 apps)
+Gustav Isaksen,Lazio,Serie A,2025-26,14.0,30,1600,5,1,0.28,0.06,0.34,Finalist,4,14M EUR direct Serie A threat (~2.10 shots/90)
+Ilias Akhomach,Villarreal,La Liga,2025-26,15.0,20,894,0,2,0.00,0.20,0.20,Finalist,4,15M EUR Moneyball xG-underperformer (1.9 xG / 0.9 xA / 0G)
