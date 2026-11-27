@@ -3,6 +3,7 @@
 An end-to-end Python data analytics and automated visual storytelling pipeline designed to identify undervalued football transfer targets using per-90 performance metrics and statistical similarity modeling.
 
 ## 🎯 Episode 1 Case Study: Replacing Mohamed Salah Under €30M
+* **Watch the Full Video Breakdown:** [Replacing Mohamed Salah With AI & Data (YouTube)](https://www.youtube.com/watch?v=-56MT8pbwE0)
 * **Key Finding:** Identified **Gustav Isaksen (€14M)** as the closest statistical profile match to Mohamed Salah among European right-wingers—offering comparable per-90 attacking output and tactical zone coverage at roughly **60% lower market valuation**.
 
 ---
